@@ -1,0 +1,23 @@
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Private keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Cloud & IaC sensitive state/files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+*credentials*.json
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
